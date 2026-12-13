@@ -177,6 +177,12 @@ select:focus { outline: none; border-color: var(--fg); }
 .order { margin-top: 0; }
 .order form { gap: 22px; }
 .note p.commission a { color: var(--fg); text-decoration-color: var(--sun); text-underline-offset: 3px; }
+.split + footer { margin-top: 110px; border-top: 1px solid var(--line); padding-top: 48px; }
+.ig { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--fg); font-size: .95rem; }
+.ig svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 1.6; }
+.ig:hover span { text-decoration: underline; text-decoration-color: var(--sun); text-underline-offset: 3px; }
+.prose p.follow { font-family: var(--body); font-size: 1rem; margin-top: 24px; color: var(--muted); }
+.follow a { color: var(--fg); text-decoration-color: var(--sun); text-underline-offset: 3px; }
 .footnav { display: flex; gap: 22px; }
 .footnav a { text-decoration: none; }
 @media (max-width: 720px) {
@@ -472,7 +478,7 @@ select:focus { outline: none; border-color: var(--fg); }
   </section>
 
 
-  <footer><p class="soon"><i aria-hidden="true"></i>Online shop coming soon</p><nav class="footnav" aria-label="Footer"><a class="mono" href="index.html">Work</a><a class="mono" href="about.html">About</a><a class="mono" href="commissions.html">Commissions</a></nav><span class="mono">© 2026 Sunshine Road, LLC</span></footer>
+  <footer><p class="soon"><i aria-hidden="true"></i>Online shop coming soon</p><nav class="footnav" aria-label="Footer"><a class="mono" href="index.html">Work</a><a class="mono" href="about.html">About</a><a class="mono" href="commissions.html">Commissions</a></nav><a class="ig" href="https://www.instagram.com/sunshineroadpottery/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg><span>@sunshineroadpottery</span></a><span class="mono">© 2026 Sunshine Road, LLC</span></footer>
 </main>
 
 <dialog id="viewer" aria-label="Photo viewer">
